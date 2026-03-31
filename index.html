@@ -317,7 +317,7 @@
 
 <script>
 const SUPABASE_URL = 'https://qhrchcxpujnxsdjxzdbm.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_rtD9YcQT031HIi7Trr4ZqA_t_1ZOudX';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFocmNoY3hwdWpueHNkanh6ZGJtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODgzMDEsImV4cCI6MjA5MDM2NDMwMX0.YVAXZHksohTE9UXFPsQZBHd37j4iqZXweEuBW9O98z0';
 const HEADERS = { 'Content-Type': 'application/json', 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + SUPABASE_KEY };
 
 const CATS = {
@@ -614,7 +614,6 @@ function copySnapshot() {
 }
 
 function render() {
-  const open    = tasks.filter(t => !t.done);
   const open    = tasks.filter(t => !t.done);
   const overdue = tasks.filter(t => isOverdue(t));
   const oo      = tasks.filter(t => !t.done && t.oo);
